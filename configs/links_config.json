@@ -1,0 +1,12 @@
+{
+    "indeed": [
+        "https://ca.indeed.com/jobs?q=data+analyst&l=Canada",
+        "https://ca.indeed.com/jobs?q=python+developer&l=Canada"
+    ],
+    "angellist": [
+        "https://angel.co/jobs?locations[]=Canada&roles[]=Data%20Analyst"
+    ],
+    "glassdoor": [
+        "https://www.glassdoor.ca/Job/canada-data-analyst-jobs-SRCH_IL.0,6_IN3_KO7,19.htm"
+    ]
+}
